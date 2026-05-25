@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.env
+.env.local
+*.env
+sidecar/venv/
+sidecar/.venv/
+__pycache__/
+*.pyc
+skills.md
+*.output
+.claude/
+package-lock.json

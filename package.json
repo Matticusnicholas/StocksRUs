@@ -1,0 +1,19 @@
+{
+  "name": "stocksrus",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Tiered-AI paper-trading rig: junior local LLM triages news, senior Grok runs TA + executes Alpaca paper trades.",
+  "scripts": {
+    "dev": "concurrently -n web,py -c green,cyan \"npm --prefix web run dev\" \"python sidecar/main.py\"",
+    "dev:web": "npm --prefix web run dev",
+    "dev:sidecar": "python sidecar/main.py",
+    "build": "npm --prefix web run build",
+    "start": "concurrently -n web,py -c green,cyan \"npm --prefix web run start\" \"python sidecar/main.py\"",
+    "db:push": "npm --prefix web run db:push",
+    "db:studio": "npm --prefix web run db:studio",
+    "install:all": "npm --prefix web install && pip install -r sidecar/requirements.txt"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
